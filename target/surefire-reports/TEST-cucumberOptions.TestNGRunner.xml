@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="cucumberOptions.TestNGRunner" time="1.765" tests="3" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="cucumberOptions.TestNGRunner" time="1.974" tests="3" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="25"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="IN"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-25.0.5.0.3\bin"/>
-    <property name="sun.java.command" value="C:\Users\Shailyam\AppData\Local\Temp\surefire13288371454639030265\surefirebooter-20261130191121306_3.jar C:\Users\Shailyam\AppData\Local\Temp\surefire13288371454639030265 2026-11-30T19-11-20_990-jvmRun1 surefire-20261130191121306_1tmp surefire_0-20261130191121306_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\Shailyam\AppData\Local\Temp\surefire9413633693245357182\surefirebooter-20261216200157506_3.jar C:\Users\Shailyam\AppData\Local\Temp\surefire9413633693245357182 2026-12-16T20-01-56_953-jvmRun1 surefire-20261216200157506_1tmp surefire_0-20261216200157506_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\target\test-classes;D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\target\classes;C:\Users\Shailyam\.m2\repository\io\cucumber\cucumber-java\8.0.4\cucumber-java-8.0.4.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\cucumber-core\8.0.4\cucumber-core-8.0.4.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\cucumber-gherkin\8.0.4\cucumber-gherkin-8.0.4.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\cucumber-gherkin-messages\8.0.4\cucumber-gherkin-messages-8.0.4.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\gherkin\42.0.1\gherkin-42.0.1.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\messages\34.2.1\messages-34.2.1.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\messages-ndjson\0.5.2\messages-ndjson-0.5.2.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\pretty-formatter\4.1.0\pretty-formatter-4.1.0.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\query\16.4.0\query-16.4.0.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\teamcity-formatter\0.3.1\teamcity-formatter-0.3.1.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\testng-xml-formatter\0.9.0\testng-xml-formatter-0.9.0.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\usage-formatter\0.2.1\usage-formatter-0.2.1.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\tag-expressions\11.0.1\tag-expressions-11.0.1.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\cucumber-expressions\20.1.0\cucumber-expressions-20.1.0.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\cucumber-json-formatter\0.4.2\cucumber-json-formatter-0.4.2.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\datatable\8.0.4\datatable-8.0.4.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\cucumber-plugin\8.0.4\cucumber-plugin-8.0.4.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\docstring\8.0.4\docstring-8.0.4.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\html-formatter\24.2.0\html-formatter-24.2.0.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\junit-xml-formatter\0.15.0\junit-xml-formatter-0.15.0.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\ci-environment\15.0.0\ci-environment-15.0.0.jar;C:\Users\Shailyam\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\Shailyam\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\Shailyam\.m2\repository\io\cucumber\cucumber-testng\8.0.4\cucumber-testng-8.0.4.jar;C:\Users\Shailyam\.m2\repository\org\testng\testng\7.12.0\testng-7.12.0.jar;C:\Users\Shailyam\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Shailyam\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Shailyam\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -31,7 +31,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\Shailyam\AppData\Local\Temp\surefire13288371454639030265\surefirebooter-20261130191121306_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\Shailyam\AppData\Local\Temp\surefire9413633693245357182\surefirebooter-20261216200157506_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="25.0.5.0.3+1-LTS-2"/>
@@ -60,7 +60,7 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="69.0"/>
   </properties>
-  <testcase name="runScenario[&quot;Admin login&quot;, &quot;Application Login&quot;](1)" classname="cucumberOptions.TestNGRunner" time="0.117">
+  <testcase name="runScenario[&quot;Admin login&quot;, &quot;Application Login&quot;](1)" classname="cucumberOptions.TestNGRunner" time="0.164">
     <system-out><![CDATA[I am in Given
 I am in When
 I am in Then
@@ -70,20 +70,23 @@ SLF4J(W): Defaulting to no-operation (NOP) logger implementation
 SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
 ]]></system-err>
   </testcase>
-  <testcase name="runScenario[&quot;Admin login&quot;, &quot;Application Login&quot;](2)" classname="cucumberOptions.TestNGRunner" time="0.006">
+  <testcase name="runScenario[&quot;Admin login&quot;, &quot;Application Login&quot;](2)" classname="cucumberOptions.TestNGRunner" time="0.014">
     <system-out><![CDATA[Inside Java programs
- 10 9 8 7
- 6 5 4
- 3 2
+I am in Up
  1
-]]></system-out>
+ 2 3
+ 4 5 6
+ 7 8 10]]></system-out>
   </testcase>
-  <testcase name="runScenario[&quot;Admin login&quot;, &quot;Application Login&quot;](3)" classname="cucumberOptions.TestNGRunner" time="0.002">
+  <testcase name="runScenario[&quot;Admin login&quot;, &quot;Application Login&quot;](3)" classname="cucumberOptions.TestNGRunner" time="0.007">
     <system-out><![CDATA[Inside Java programs
- 1 2 3 4
- 5 6 7
- 8 9
- 10
+I am in Down
+ 1 2 3 4 5 6
+ 7 8 9 10 11
+ 12 13 14 15
+ 16 17 18
+ 19 20
+ 21
 ]]></system-out>
   </testcase>
 </testsuite>
