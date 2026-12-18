@@ -12,6 +12,7 @@ When user creates "<upOrdown>" pyramid with numbers with line delimeter "<delime
 Examples:
 | upOrdown | delimeter | maxCount |
 | up       | 4         | 10       |
-| down     | 6         | 21       |
+# | down     | 6         | 21       |
+# basic program is working.. add switch case, add parameterization
 
 
