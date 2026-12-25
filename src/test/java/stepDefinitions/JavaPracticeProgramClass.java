@@ -131,7 +131,87 @@ public class JavaPracticeProgramClass {
 	}
 	
 	
+	@When("User sorts the array in {string} order")
+	public void user_sorts_the_array_in_order(String ascendingOrdescending) {
+		int arr[] = {12,14,1,5,9,15,3};
+		 switch (ascendingOrdescending) {
+	    case "ascending":
+		for (int i=0; i< arr.length; i++) {
+			
+			for(int j=i+1; j< arr.length;j++) {
+				
+				if(arr[i] > arr[j]) {
+					int receivedArr[] = swapIntegers(arr[i], arr[j]); 
+					arr[i] = receivedArr[0];
+					arr [j] = receivedArr[1];
+				}
+				
+			}
+			
+		}
+		
+		System.out.println("printing swapped array for ascending: ");
+		int asc = 0;
+		while (asc<arr.length) {
+			System.out.println(arr[asc]);
+			asc++;
+		}
+		
+		
+		break;
+		
+		    case "descending":
+		    	for (int i=0; i< arr.length; i++) {
+					
+					for(int j=i+1; j< arr.length;j++) {
+						
+						if(arr[j] > arr[i]) {
+							int receivedArr[] = swapIntegers(arr[i], arr[j]); 
+							arr[i] = receivedArr[0];
+							arr [j] = receivedArr[1];
+						}
+						
+					}
+					
+				}
+				
+				System.out.println("printing swapped array for descending: ");
+				int dec = 0;
+				while (dec<arr.length) {
+					System.out.println(arr[dec]);
+					dec++;
+				}
+		
+		    	
+		    	break;
+	}
+	}
 	
+	public static int[] swapIntegers (int a, int b) {
+		int arrToSend[] = {b, a};
+		return arrToSend;
+	}
 	
-	
+	@When("User reverses the string {string} and check if it is palindrome")
+	public void user_reverses_the_string_and_check_if_it_is_palindrome(String stringToReverse) {
+		/*
+		 * String reversedString ; char a; for (int i=0; i<stringToReverse.length();
+		 * i++) { a = stringToReverse.charAt(i);
+		 * reversedString.charAt(stringToReverse.length()-i) = String.valueOf(a); }
+		 */
+		
+		String reversedString = "";
+
+		for (int i = stringToReverse.length() - 1; i >= 0; i--) {
+		    char a = stringToReverse.charAt(i);
+		    reversedString= reversedString+  a;
+		}
+		System.out.println("Reversed string is: "+reversedString);
+		
+		if (stringToReverse.equals(reversedString)) 
+			System.out.println("The string is palindrome");
+		else
+			System.out.println("The string is not palindrome");
+		
+	}
 }
