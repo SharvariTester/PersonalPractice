@@ -1,6 +1,7 @@
 package stepDefinitions;
 
 import java.lang.classfile.instruction.SwitchCase;
+import java.util.ArrayList;
 
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.When;
@@ -214,4 +215,29 @@ public class JavaPracticeProgramClass {
 			System.out.println("The string is not palindrome");
 		
 	}
+	
+	@When("user finds unique number in a list of array and to check which number appeared how many times")
+	public void user_finds_unique_number_in_a_list_of_array_and_to_check_which_number_appeared_how_many_times() {
+	   
+		int[] givenArray = {3,4,2,2,3,6,7,8,8,8,7,6,6,3,10,7,7,5};
+		ArrayList<Integer> listStorage = new ArrayList<Integer>();
+		
+		for (int i=0; i<givenArray.length; i++) {
+			int k = 0;
+			if(! listStorage.contains(givenArray[i])) {
+			for (int j=1; j<givenArray.length; j++) {
+				if(givenArray[i]==givenArray[j]) 
+					k++;
+				
+			}
+			
+			if(k==1)
+				System.out.println("In the given array, unique number is: "+givenArray[i]);
+			
+			System.out.println("The number : "+givenArray[i]+ " is repeased "+k+" times");
+			listStorage.add(givenArray[i]);
+			}
+		}
+	}
+	
 }
