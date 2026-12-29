@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.When;
 
-public class JavaPracticeProgramClass {
+public class JavaPracticeProgramStepDef {
 
 	@Given("User checks basic java program")
 	public void user_checks_basic_java_program() {

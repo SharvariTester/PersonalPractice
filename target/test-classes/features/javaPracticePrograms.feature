@@ -12,6 +12,7 @@ And User finds a minimum number in matrix and the maximum number in a column of 
 And User sorts the array in "<ascendingOrdescending>" order
 And User reverses the string "<stringToReverse>" and check if it is palindrome
 And user finds unique number in a list of array and to check which number appeared how many times
+## do java stream progs
 
 Examples:
 | upOrdown | delimeter | maxCount | minimumOrmaximum | ascendingOrdescending | stringToReverse |
