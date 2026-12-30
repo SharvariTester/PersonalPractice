@@ -17,6 +17,6 @@ And user finds unique number in a list of array and to check which number appear
 Examples:
 | upOrdown | delimeter | maxCount | minimumOrmaximum | ascendingOrdescending | stringToReverse |
 | up       | 6         | 21       | minimum          | ascending             | read the paper  |
-| down     | 7         | 28       | maximum          | descending            | madam           |
+# | down     | 7         | 28       | maximum          | descending            | madam           |
 
 
