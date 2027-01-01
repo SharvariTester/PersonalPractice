@@ -234,7 +234,7 @@ public class JavaPracticeProgramStepDef {
 			if(k==1)
 				System.out.println("In the given array, unique number is: "+givenArray[i]);
 			
-			System.out.println("The number : "+givenArray[i]+ " is repeased "+k+" times");
+			System.out.println("The number : "+givenArray[i]+ " is repeated "+k+" times");
 			listStorage.add(givenArray[i]);
 			}
 		}

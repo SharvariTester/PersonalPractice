@@ -1,4 +1,9 @@
 D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\src\test\java\cucumberOptions\TestNGRunner.java
+D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\src\test\java\pageObjects\LandingPage.java
+D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\src\test\java\pageObjects\OffersPage.java
+D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\src\test\java\stepDefinitions\Backup.java
 D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\src\test\java\stepDefinitions\JavaPracticeProgramStepDef.java
 D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\src\test\java\stepDefinitions\MainSteps.java
-D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\src\test\java\stepDefinitions\SeleniumProgramsStepDef.java
+D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\src\test\java\stepDefinitions\SeleniumRSLandingPageStepDef.java
+D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\src\test\java\stepDefinitions\SeleniumRSOffersPageStepDef.java
+D:\Sharvari\Study\EclipseWorkspaces\PracticeProject\AutomationPractice\src\test\java\utils\TestContextSetup.java
